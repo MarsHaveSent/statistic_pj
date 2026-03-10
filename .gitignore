@@ -1,0 +1,14 @@
+content/
+*.csv
+*.csv.gz
+*.zip
+*.parquet
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.so
+*.pkl
+
+.DS_Store
+Thumbs.db
